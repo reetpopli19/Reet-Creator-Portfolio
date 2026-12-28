@@ -562,3 +562,65 @@ footer{
     min-height:920px;
   }
 }
+@media (max-width: 720px) {
+  .two {
+    grid-template-columns: 1fr;
+  }
+  #p1 .about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    align-items: center;
+    min-height: auto;
+    margin-top: 10px;
+  }
+
+  #p1 .portrait {
+    grid-column: 1 / -1;
+    order: -1;
+    width: min(290px, 82vw);
+    height: auto;
+    aspect-ratio: 3 / 4;
+    margin: 0 auto 12px;
+  }
+
+  #p1 .about-note {
+    position: static;
+    max-width: none;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.25;
+    padding: 6px;
+    transform: rotate(-2deg);
+  }
+
+  #p1 .about-note:nth-of-type(even) {
+    transform: rotate(2deg);
+  }
+
+  #p1 .sticker {
+    display: none;
+  }
+  #p2 .card .media {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+  #p9 .contact {
+    font-size: clamp(16px, 4.8vw, 20px);
+  }
+
+  #p9 .grid.two .grid.two {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  #p9 .grid.two .grid.two .card {
+    margin-top: 0 !important;
+  }
+
+  #p9 .grid.two .grid.two .media {
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+}
